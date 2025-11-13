@@ -1,0 +1,18 @@
+{
+  "owner_name": "Piyush Boss",
+  "assistant_name": "KAI",
+  "language": "auto",
+  "gender": "female",
+  "preferences": {
+    "music_platform": "youtube",
+    "default_city": "Lucknow",
+    "voice_speed": 180
+  },
+  "custom_commands": {
+    "good night": "Good night Boss! Have sweet dreams!",
+    "i love you": "I am just an assistant Boss, but I care for you!"
+  },
+  "favorites": {
+    "music": "Arijit Singh"
+  }
+}
