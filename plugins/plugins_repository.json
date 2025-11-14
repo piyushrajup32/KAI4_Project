@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "features": {
+    "youtube_downloader": {
+      "description": "Download YouTube videos.",
+      "files": [
+        "plugins/youtube_downloader.py"
+      ]
+    },
+    "whatsapp_sender": {
+      "description": "Send WhatsApp messages automatically.",
+      "files": [
+        "plugins/whatsapp_sender.py"
+      ]
+    }
+  }
+}
